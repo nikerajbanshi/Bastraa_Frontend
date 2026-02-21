@@ -4,7 +4,7 @@ import Link from "next/link";
 import ProductCard from "../products/Card";
 
 const PopularProducts = async () => {
-  const products = await getProducts({ category: "Smartphones", limit: 4 });
+  const products = await getProducts({ category: "shoes", limit: 4 });
 
   return (
     <section className="py-12 bg-gray-50 dark:bg-gray-900">

@@ -22,7 +22,7 @@ const ContactSection = () => {
                     Our Location
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
-                    Prithvi Path, Dharan-2, Sunsari
+                    Gaushala chowk, Biratnagar-12, Morang
                   </p>
                 </div>
               </div>
@@ -48,7 +48,7 @@ const ContactSection = () => {
                     Email address
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
-                    info@codeit.com.np
+                    info@bastraaorg.com
                   </p>
                 </div>
               </div>
@@ -71,7 +71,7 @@ const ContactSection = () => {
             <h3 className="text-xl font-semibold text-gray-800 dark:text-white mb-6">
               Send Us a Message
             </h3>
-            <form action className="space-y-4">
+            <form className="space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <label

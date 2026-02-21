@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const BestSeller = async () => {
-  const productId = "697f6ee35aaeba83ee1a8a64";
+  const productId = "6994443d378b173bcbe4d0e9";
 
   const product = await getProductById(productId);
 

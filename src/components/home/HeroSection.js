@@ -10,12 +10,11 @@ const HeroSection = () => {
         <div className="flex flex-col md:flex-row items-center gap-5">
           <div className="md:w-1/2 mb-8 md:mb-0">
             <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4 dark:text-gray-200">
-              Innovative <span className="text-primary">Techno</span> Products
+              Elegant  <span className="text-primary">Fashion</span> Products
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem
-              cupiditate et est facilis nisi mollitia harum aspernatur excepturi
-              doloremque earum.
+               Where modern trends meet refined style — explore clothing that brings out your confidence. <br/>
+               <span className="text-indigo-600 font-medium">Discover carefully crafted designs</span> that blend comfort, elegance, and timeless appeal.
             </p>
             <div className="flex space-x-4">
               <Link
@@ -37,7 +36,7 @@ const HeroSection = () => {
               <div className="absolute -left-4 -top-4 w-full h-full bg-primary/20 rounded-2xl" />
               <Image
                 className="rounded-2xl shadow-lg object-cover relative"
-                src="/assets/images/hero-img.jpg"
+                src="/assets/images/hero-img.png"
                 alt=""
                 height={600}
                 width={800}

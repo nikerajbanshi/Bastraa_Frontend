@@ -7,7 +7,7 @@ import {
 } from "@/api/products";
 
 export const metadata = {
-  title: "Products | Techno",
+  title: "Products | Bastraa",
 };
 
 const ProductsPage = async ({ searchParams }) => {

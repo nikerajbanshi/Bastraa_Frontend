@@ -9,33 +9,41 @@ const ProductImage = ({ images }) => {
 
   return (
     <div>
-      <div className="flex justify-center">
+      {/* Main Image */}
+      <div className="w-full max-w-3xl mx-auto h-96 sm:h-112 md:h-128 relative rounded-lg overflow-hidden">
         {image ? (
           <Image
             src={image}
-            alt=""
-            height={800}
-            width={1200}
-            className="w-auto h-100"
+            alt="Product"
+            fill
+            className="object-contain"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 60vw"
           />
         ) : (
-          <div className="h-100 w-full flex items-center justify-center bg-gray-50 dark:bg-gray-700 rounded-lg">
+          <div className="h-full w-full flex items-center justify-center bg-gray-50 dark:bg-gray-700 rounded-lg">
             <FaImage className="text-9xl text-gray-500" />
           </div>
         )}
       </div>
 
-      <div className="flex items-center justify-center gap-3 h-28 mt-5">
+      {/* Thumbnail Images */}
+      <div className="flex items-center justify-center gap-3 mt-5 overflow-x-auto">
         {images.map((item, index) => (
-          <Image
+          <div
             key={index}
-            className={`${item == image ? "border-primary" : "border-gray-300"} h-28 w-28 border-2 p-2 rounded-lg object-contain`}
-            src={item}
+            className={`relative w-20 h-20 border-2 p-1 rounded-lg cursor-pointer ${
+              item === image ? "border-primary" : "border-gray-300"
+            }`}
             onClick={() => setImage(item)}
-            alt=""
-            height={800}
-            width={1200}
-          />
+          >
+            <Image
+              src={item}
+              alt={`Thumbnail ${index + 1}`}
+              fill
+              className="object-contain rounded-lg"
+              sizes="80px"
+            />
+          </div>
         ))}
       </div>
     </div>

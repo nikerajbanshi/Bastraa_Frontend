@@ -42,12 +42,13 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
             <h4 className="text-xl font-semibold">
-              <i className="fas fa-laptop" /> Techno
+              <i className="fas fa-laptop" /> Bastraa
             </h4>
             <p className="text-gray-400 mb-4">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum,
-              cum. Doloribus cumque molestias corporis optio nihil sunt hic,
-              iure nobis!
+              Where modern trends meet refined style — explore clothing that brings
+              out your confidence. <br />
+              Discover carefully crafted designs that blend comfort, elegance, and timeless appeal.
+              
             </p>
             <div className="flex space-x-4">
               <a
@@ -138,7 +139,7 @@ const Footer = () => {
           </div>
         </div>
         <p className="text-center border-t pt-8 text-gray-400">
-          © 2026 Techno. All rights reserved.
+          © 2026 Bastraa. All rights reserved.
         </p>
       </div>
     </footer>

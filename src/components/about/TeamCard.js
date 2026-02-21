@@ -7,15 +7,15 @@ const TeamCard = () => {
     <div className="flex flex-col items-center bg-gray-50 shadow dark:bg-gray-800 rounded-2xl px-6 py-8">
       <Image
         className="w-24 h-24 mb-6 rounded-full object-cover"
-        src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=400"
+        src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=400"
         alt="Bonnie image"
         height={200}
         width={200}
       />
       <h5 className="mb-0.5 text-xl font-semibold tracking-tight text-heading">
-        Bonnie Green
+        Nikesh Rajbanshi
       </h5>
-      <span className="text-sm text-body">Visual Designer</span>
+      <span className="text-sm text-body">Founder & CEO</span>
       <div className="flex mt-4 md:mt-6 gap-4">
         <button
           type="button"

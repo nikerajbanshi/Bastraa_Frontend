@@ -3,7 +3,7 @@ import Link from "next/link";
 import { FaBullseye, FaEye, FaLightbulb } from "react-icons/fa";
 
 export const metadata = {
-  title: "About | Techno",
+  title: "About | Bastraa",
 };
 
 const AboutPage = () => {
@@ -16,17 +16,13 @@ const AboutPage = () => {
               <h1 className="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white pb-6">
                 We&apos;re on a mission to <br />
                 <span className="ml-3 bg-linear-to-r from-primary to-pink-700 bg-clip-text text-transparent">
-                  Simplify Technology
+                  make fashion effortless.
                 </span>
               </h1>
               <p className="text-gray-600 dark:text-gray-700 mb-8">
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Alias
-                necessitatibus illum animi nulla. Accusantium amet minima vero.
-                Itaque laudantium voluptatem sit suscipit a perferendis soluta
-                reprehenderit! Animi ut provident esse voluptas possimus, illum
-                velit debitis maxime officiis repellendus. Error doloremque
-                minima veniam voluptas id. Voluptatibus pariatur aut vitae
-                maxime et.
+                At Bastraa, we blend style, comfort, and quality to bring you clothing that inspires confidence.
+                Our curated collections are designed to suit your unique taste, making it easy to look and feel your best every day.
+                From timeless classics to the latest trends, we ensure that every piece is crafted with care, elegance, and attention to detail.
               </p>
 
               <Link
@@ -52,11 +48,7 @@ const AboutPage = () => {
             <div>
               <h3 className="text-2xl font-medium mb-8">Introduction</h3>
               <p className="text-gray-600 mb-4 dark:text-gray-400">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque
-                vero veniam ex, doloribus rem ipsa illo possimus aspernatur
-                voluptates maiores soluta facilis iure aliquid tenetur,
-                excepturi sit delectus, blanditiis perspiciatis voluptatum quae
-                id tempora deserunt. Minima maxime dolor aut impedit.
+                At Bastraa, we believe that fashion is more than just clothing—it’s a way to express your personality and confidence. Founded with the goal of making style accessible, Bastraa combines timeless designs, modern trends, and quality craftsmanship to help you look and feel your best every day.
               </p>
 
               <p className="text-gray-600 mb-4 dark:text-gray-400">
@@ -72,16 +64,14 @@ const AboutPage = () => {
                 <div>
                   <h4 className="font-semibold">Our Mission</h4>
                   <p className="text-sm text-gray-600 dark:text-gray-400">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Provident, placeat!
+                    To create a seamless fashion experience that blends comfort, elegance, and style.
                   </p>
                 </div>
                 <FaEye className="p-3 rounded-full bg-pink-100 text-pink-700 text-lg min-w-10 h-10" />
                 <div>
                   <h4 className="font-semibold">Our Vision</h4>
                   <p className="text-sm text-gray-600 dark:text-gray-400">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Provident, placeat!
+                    To become a trusted name in fashion, known for exceptional quality.
                   </p>
                 </div>
               </div>
